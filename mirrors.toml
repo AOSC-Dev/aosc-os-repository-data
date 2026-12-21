@@ -43,6 +43,15 @@ attributes = [ "full", "dual-stack", "tracking" ]
 protocols = [ "https", "rsync" ]
 url = "https://repo-hk.aosc.io/anthon/"
 
+[mirror-tokyo]
+description.default = "AOSC repository mirror (Tokyo, sponsored by NoBrand Cloud)"
+description.zh_CN = "安同开源社区镜像（东京，由 NoBrand Cloud 赞助）"
+location.region = "AS-JP-13"
+location.code = "AS-JAPAN"
+attributes = [ "full", "dual-stack" ]
+protocols = [ "https" ]
+url = "https://tokyo.mirrors.aosc.io/anthon/"
+
 [cernet]
 description.default = "CERNET mirror"
 description.zh_CN = "校园网联合镜像站"
@@ -239,7 +248,7 @@ location.region = "GLOBAL"
 location.code = "GLOBAL"
 attributes = [ "cdn", "dual-stack" ]
 protocols = [ "https" ]
-url = "https://cdn.mirror.anthonos.org/anthon/"
+url = "https://fastly.mirrors.aosc.io/anthon/"
 
 [nju]
 description.default = "Nanjing University OSS Mirror (NJU Mirror)"
@@ -420,3 +429,12 @@ location.code = "CIS-WEST"
 attributes = [ "full", "ipv4-only" ]
 protocols = [ "https" ]
 url = "https://mirrors.loongfans.ru/anthon/"
+
+[pysio]
+description.default = "Pysio's Mirror, with a Panda's ❤"
+description.zh_CN = "Pysio - 熊猫为爱发电的镜像"
+location.region = "AS-CN-JS"
+location.code = "CN-EAST"
+attributes = [ "full", "ipv4-only" ]
+protocols = [ "https" ]
+url = "https://mirrors.pysio.online/anthon/"
